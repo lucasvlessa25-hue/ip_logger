@@ -6,7 +6,7 @@ app = Flask(__name__)
 # Arquivo onde as vítimas serão salvas
 LOG_FILE = "victims.txt"
 
-@app.route('/go')
+@app.route('/')
 def capture():
     # 1. Captura o link de destino da URL (ex: /go?url=google.com)
     target_url = request.args.get('url')
