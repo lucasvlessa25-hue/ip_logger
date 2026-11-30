@@ -43,7 +43,8 @@ def capture():
 
     return redirect(target_url)
 
+import os
+
 if __name__ == "__main__":
-    # Roda o servidor na porta 80 (porta padrão HTTP)
-    # Nota: Para rodar na porta 80, você precisará de privilégios de administrador
-    app.run(host='0.0.0.0', port=80)
+    port = int(os.environ.get("PORT", 10000))
+    app.run(host="0.0.0.0", port=port)
